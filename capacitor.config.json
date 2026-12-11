@@ -1,0 +1,7 @@
+{
+  "appId": "com.paryx.finance",
+  "appName": "PARYX",
+  "webDir": "docs",
+  "server": { "androidScheme": "https" },
+  "plugins": { "CapacitorHttp": { "enabled": true } }
+}
