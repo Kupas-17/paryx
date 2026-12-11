@@ -1,0 +1,31 @@
+{
+  "id": "./",
+  "name": "PARYX — Own Your Financial Future",
+  "short_name": "PARYX",
+  "description": "Kişisel finans kontrol panelin.",
+  "lang": "tr-TR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#07131B",
+  "theme_color": "#07131B",
+  "icons": [
+    {
+      "src": "paryx-pwa-192-20261209.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "paryx-pwa-512-20261209.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": [
+    "finance",
+    "productivity"
+  ]
+}
